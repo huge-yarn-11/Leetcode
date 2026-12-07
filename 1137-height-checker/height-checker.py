@@ -1,6 +1,5 @@
 class Solution:
     def heightChecker(self, heights: list[int]) -> int:
-        expected = []
         expected = sorted(heights)
         count = 0
         for i in range(len(heights)):
